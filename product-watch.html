@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CartNova | Smart Watch</title>
+
+  <link rel="stylesheet" href="css/product.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- ===========================
+      SIMPLE PRODUCT HEADER
+=========================== -->
+<header class="product-header">
+  <div class="ph-left">
+    <img src="images/logo.png" class="ph-logo">
+    <span class="ph-name">CartNova</span>
+  </div>
+
+  <div class="ph-right">
+    <a href="cart.html" class="cart-btn">
+      <i class="fas fa-shopping-cart"></i> Cart
+    </a>
+  </div>
+</header>
+
+
+<!-- ===========================
+      PRODUCT PAGE MAIN
+=========================== -->
+<section class="product-container">
+
+  <!-- LEFT: IMAGE GALLERY -->
+  <div class="product-gallery">
+    <img id="main-img" src="images/products/watch.jpg" class="main-image">
+
+    <div class="thumb-row">
+      <img src="images/products/watch.jpg" onclick="changeImage(this)">
+      <img src="images/products/watch2.jpg" onclick="changeImage(this)">
+      <img src="images/products/watch3.jpg" onclick="changeImage(this)">
+      <img src="images/products/watch4.jpg" onclick="changeImage(this)">
+    </div>
+  </div>
+
+
+  <!-- RIGHT: PRODUCT DETAILS -->
+  <div class="product-info">
+
+    <h1 class="product-title">Smart Watch – NovaTech Edition</h1>
+
+    <div class="rating-box">
+      ⭐⭐⭐⭐☆ <span class="rating-count">(1,243 reviews)</span>
+    </div>
+
+    <!-- Price Section -->
+    <div class="price-box">
+      <span class="new-price">₹3,999</span>
+      <span class="old-price">₹4,999</span>
+      <span class="discount-tag">20% OFF</span>
+    </div>
+
+    <!-- Coupons -->
+    <div class="coupon-box">
+      <p><i class="fas fa-ticket-alt"></i> Coupons Available</p>
+      <button>Get ₹200 OFF</button>
+    </div>
+
+    <!-- Shipping -->
+    <div class="shipping-box">
+      <p><i class="fas fa-truck"></i> Free Delivery</p>
+      <p><i class="fas fa-map-marker-alt"></i> Ships to: India</p>
+      <p><i class="fas fa-clock"></i> Estimated delivery: 3–5 days</p>
+    </div>
+
+    <!-- Highlights -->
+    <div class="highlights">
+      <h3>Highlights</h3>
+      <ul>
+        <li>1.7" HD Touch Display</li>
+        <li>Heart Rate & SpO2 Tracking</li>
+        <li>7-Day Battery Life</li>
+        <li>Waterproof (IP67)</li>
+        <li>Bluetooth 5.2</li>
+      </ul>
+    </div>
+
+    <!-- Buttons -->
+    <div class="cta-buttons">
+      <a href="cart.html" class="buy-now">Buy Now</a>
+      <a href="cart.html" class="add-cart"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+    </div>
+
+    <!-- Specifications -->
+    <div class="specs-box">
+      <h3>Specifications</h3>
+      <table>
+        <tr><td>Display</td><td>1.7" HD</td></tr>
+        <tr><td>Battery</td><td>7 Days</td></tr>
+        <tr><td>Waterproof</td><td>IP67</td></tr>
+        <tr><td>Bluetooth</td><td>5.2</td></tr>
+        <tr><td>Modes</td><td>20+ Fitness Modes</td></tr>
+      </table>
+    </div>
+
+    <!-- Seller Info -->
+    <div class="seller-box">
+      <h3>Seller</h3>
+      <p><b>NovaTech Official Store</b></p>
+      <p>⭐ 4.8 rating | 10k+ sales</p>
+      <p><i class="fas fa-shield-alt"></i> CartNova Buyer Protection</p>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+function changeImage(el) {
+  document.getElementById("main-img").src = el.src;
+}
+</script>
+
+</body>
+</html>

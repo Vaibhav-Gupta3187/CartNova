@@ -1,0 +1,123 @@
+/* ===========================
+   ABOUT PAGE STYLES
+=========================== */
+
+/* Hero */
+.about-hero {
+  background: url("../images/about-banner.jpg") center/cover no-repeat;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-hero-text {
+  background: skyblue;
+  padding: 30px 50px;
+  border-radius: 12px;
+  text-align: center;
+  color: #fff;
+}
+
+.about-hero-text h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+/* About intro */
+.about {
+  padding: 60px 0;
+}
+
+.about-intro {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.about-intro h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.about-intro p {
+  font-size: 16px;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.7;
+  color: #444;
+}
+
+/* Mission + Vision */
+.mission-vision {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px,1fr));
+  gap: 25px;
+  margin: 40px 0;
+}
+
+.mv-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.mv-card i {
+  font-size: 45px;
+  color: #ff4c3b;
+  margin-bottom: 12px;
+}
+
+.mv-card h3 {
+  margin-bottom: 10px;
+}
+
+/* WHY CHOOSE US */
+.why-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 25px;
+}
+
+.why-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+}
+
+.why-card i {
+  font-size: 38px;
+  color: #ff4c3b;
+  margin-bottom: 10px;
+}
+
+.why-card h3 {
+  margin-bottom: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .about-hero {
+    height: 230px;
+  }
+
+  .about-hero-text h1 {
+    font-size: 28px;
+  }
+}

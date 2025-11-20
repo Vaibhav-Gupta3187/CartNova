@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CartNova | Ceramic Coffee Mug</title>
+
+  <link rel="stylesheet" href="css/product.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- ===========================
+      SIMPLE PRODUCT HEADER
+=========================== -->
+<header class="product-header">
+  <div class="ph-left">
+    <img src="images/logo.png" class="ph-logo">
+    <span class="ph-name">CartNova</span>
+  </div>
+
+  <div class="ph-right">
+    <a href="cart.html" class="cart-btn">
+      <i class="fas fa-shopping-cart"></i> Cart
+    </a>
+  </div>
+</header>
+
+
+<!-- ===========================
+      PRODUCT PAGE MAIN
+=========================== -->
+<section class="product-container">
+
+  <!-- LEFT: IMAGE GALLERY -->
+  <div class="product-gallery">
+    <img id="main-img" src="images/products/mug.jpg" class="main-image">
+
+    <div class="thumb-row">
+      <img src="images/products/mug.jpg" onclick="changeImage(this)">
+      <img src="images/products/mug1.jpg" onclick="changeImage(this)">
+<img src="images/products/mug2.jpg" onclick="changeImage(this)">
+<img src="images/products/mug3.jpg" onclick="changeImage(this)">
+
+      <!-- Add mug2/mug3 if created -->
+    </div>
+  </div>
+
+
+  <!-- RIGHT: PRODUCT DETAILS -->
+  <div class="product-info">
+
+    <h1 class="product-title">Classic Ceramic Coffee Mug – 350ml | Heat Resistant</h1>
+
+    <div class="rating-box">
+      ⭐⭐⭐⭐⭐ <span class="rating-count">(1,984 reviews)</span>
+    </div>
+
+    <!-- Price Section -->
+    <div class="price-box">
+      <span class="new-price">₹299</span>
+      <span class="old-price">₹499</span>
+      <span class="discount-tag">40% OFF</span>
+    </div>
+
+    <!-- Highlights -->
+    <div class="highlights">
+      <h3>Highlights</h3>
+      <ul>
+        <li>High-quality ceramic build</li>
+        <li>350ml capacity – perfect for coffee/tea</li>
+        <li>Heat-resistant and durable</li>
+        <li>Dishwasher and microwave safe</li>
+        <li>Smooth gloss finish</li>
+      </ul>
+    </div>
+
+    <!-- Buttons -->
+    <div class="cta-buttons">
+      <a href="cart.html" class="buy-now">Buy Now</a>
+      <a href="cart.html" class="add-cart"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+    </div>
+
+    <!-- Specifications -->
+    <div class="specs-box">
+      <h3>Specifications</h3>
+      <table>
+        <tr><td>Capacity</td><td>350 ml</td></tr>
+        <tr><td>Material</td><td>Ceramic</td></tr>
+        <tr><td>Finish</td><td>Gloss</td></tr>
+        <tr><td>Microwave Safe</td><td>Yes</td></tr>
+        <tr><td>Dishwasher Safe</td><td>Yes</td></tr>
+      </table>
+    </div>
+
+    <!-- Care Instructions -->
+    <div class="detail-box">
+      <h3>Care Instructions</h3>
+      <p>Wash gently with soft sponge. Avoid strong chemical cleaners.</p>
+    </div>
+
+    <!-- Shipping -->
+    <div class="shipping-box">
+      <p><i class="fas fa-truck"></i> Free Delivery on orders above ₹299</p>
+      <p><i class="fas fa-clock"></i> Delivery: 2–4 days</p>
+      <p><i class="fas fa-map-marker-alt"></i> Ships across India</p>
+    </div>
+
+    <!-- Seller Info -->
+    <div class="seller-box">
+      <h3>Seller</h3>
+      <p><b>HomeEssentials Store</b></p>
+      <p>⭐ 4.8 rating | 8k+ sales</p>
+      <p><i class="fas fa-shield-alt"></i> CartNova Buyer Protection</p>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+function changeImage(el) {
+  document.getElementById("main-img").src = el.src;
+}
+</script>
+
+</body>
+</html>

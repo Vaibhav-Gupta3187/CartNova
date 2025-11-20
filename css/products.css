@@ -1,0 +1,110 @@
+/* ===============================
+   PRODUCTS PAGE
+=============================== */
+
+.products-page {
+  padding: 60px 0;
+}
+
+/* Header */
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.products-header h2 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.products-sort select {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* Product grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+  gap: 28px;
+}
+
+/* Product card (same style as upgraded home cards) */
+.product-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.35s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Image box */
+.product-img-box {
+  position: relative;
+}
+
+.product-img-box img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* Tag */
+.tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #ff4c3b;
+  color: #fff;
+  padding: 5px 12px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+/* Text */
+.product-card h3 {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.price {
+  color: #ff4c3b;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 5px 0 15px;
+}
+
+/* Button */
+.buy-btn {
+  background: #ff4c3b;
+  color: #fff;
+  padding: 10px 20px;
+  display: inline-block;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: #d53a2a;
+}

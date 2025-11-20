@@ -1,0 +1,347 @@
+/* ==========================================================
+   CARTNOVA - PREMIUM PRODUCT PAGE (AliExpress Style)
+   Works for all product pages: watch, headphones, jacket, etc.
+   ========================================================== */
+
+/* ---------- GLOBAL ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fafafa;
+  color: #222;
+}
+
+/* ---------- SIMPLE PRODUCT HEADER ---------- */
+.product-header {
+  background: #ffffff;
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1.5px solid #e6e6e6;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.ph-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ph-logo {
+  width: 38px;
+  height: 38px;
+}
+
+.ph-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ff3d2e;
+}
+
+.cart-btn {
+  padding: 8px 15px;
+  background: #ff3d2e;
+  color: #fff;
+  border-radius: 25px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cart-btn:hover {
+  background: #d82c20;
+}
+
+
+/* ---------- PRODUCT PAGE CONTAINER ---------- */
+.product-container {
+  width: 90%;
+  max-width: 1300px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+}
+
+
+/* ---------- LEFT IMAGE GALLERY ---------- */
+.product-gallery {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.main-image {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.thumb-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.thumb-row img {
+  width: 85px;
+  height: 85px;
+  border-radius: 10px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 2px solid transparent;
+}
+
+.thumb-row img:hover {
+  transform: scale(1.05);
+  border: 2px solid #ff3d2e;
+}
+
+
+/* ---------- PRODUCT INFO RIGHT SIDE ---------- */
+.product-info {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.product-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.rating-box {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.rating-count {
+  font-size: 14px;
+  color: #666;
+  margin-left: 6px;
+}
+
+
+/* ---------- PRICING ---------- */
+.price-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.new-price {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ff3d2e;
+}
+
+.old-price {
+  font-size: 16px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.discount-tag {
+  background: #ff3d2e;
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+
+/* ---------- COUPON BOX ---------- */
+.coupon-box {
+  background: #fff5f4;
+  border: 1px dashed #ff3d2e;
+  padding: 12px;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+.coupon-box button {
+  margin-top: 8px;
+  padding: 8px 15px;
+  border: none;
+  background: #ff3d2e;
+  color: #fff;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.coupon-box button:hover {
+  background: #d82c20;
+}
+
+
+/* ---------- SHIPPING BOX ---------- */
+.shipping-box {
+  background: #f6f6f6;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 20px 0;
+  line-height: 1.6;
+}
+
+
+/* ---------- HIGHLIGHTS ---------- */
+.highlights h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.highlights ul {
+  margin-left: 20px;
+  line-height: 1.7;
+  color: #444;
+}
+
+
+/* ---------- CTA BUTTONS ---------- */
+.cta-buttons {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.buy-now,
+.add-cart {
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.buy-now {
+  background: #ff3d2e;
+  color: white;
+}
+
+.buy-now:hover {
+  background: #d82c20;
+}
+
+.add-cart {
+  background: white;
+  border: 2px solid #ff3d2e;
+  color: #ff3d2e;
+}
+
+.add-cart:hover {
+  background: #ff3d2e;
+  color: white;
+}
+
+
+/* ---------- SPECIFICATIONS ---------- */
+.specs-box {
+  margin-top: 20px;
+}
+
+.specs-box table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.specs-box td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 15px;
+}
+
+.specs-box td:first-child {
+  font-weight: 600;
+  width: 35%;
+}
+
+
+/* ---------- SELLER BOX ---------- */
+.seller-box {
+  margin-top: 25px;
+  background: #f8f8f8;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.seller-box h3 {
+  margin-bottom: 6px;
+}
+
+
+/* ---------- SIZE BUTTONS (Jacket, Shoes, etc.) ---------- */
+.size-buttons button {
+  padding: 8px 15px;
+  border-radius: 8px;
+  background: white;
+  border: 1.5px solid #ccc;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.size-buttons button:hover {
+  border-color: #ff3d2e;
+  color: #ff3d2e;
+}
+
+
+/* ---------- COLOR BOX (Jacket) ---------- */
+.color-list {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.color {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  cursor: pointer;
+}
+
+.color.black { background: #000; }
+.color.navy { background: #1a2a44; }
+.color.grey { background: #888; }
+
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+@media (max-width: 992px) {
+  .product-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .product-info {
+    padding: 18px;
+  }
+
+  .product-title {
+    font-size: 22px;
+  }
+
+  .new-price {
+    font-size: 26px;
+  }
+
+  .main-image {
+    height: auto;
+  }
+}

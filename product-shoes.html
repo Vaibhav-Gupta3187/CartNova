@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CartNova | Lightweight Running Shoes</title>
+
+  <link rel="stylesheet" href="css/product.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- ===========================
+      SIMPLE PRODUCT HEADER
+=========================== -->
+<header class="product-header">
+  <div class="ph-left">
+    <img src="images/logo.png" class="ph-logo">
+    <span class="ph-name">CartNova</span>
+  </div>
+
+  <div class="ph-right">
+    <a href="cart.html" class="cart-btn">
+      <i class="fas fa-shopping-cart"></i> Cart
+    </a>
+  </div>
+</header>
+
+
+<!-- ===========================
+      PRODUCT PAGE MAIN
+=========================== -->
+<section class="product-container">
+
+  <!-- LEFT: IMAGE GALLERY -->
+  <div class="product-gallery">
+    <img id="main-img" src="images/products/shoes.jpg" class="main-image">
+
+    <div class="thumb-row">
+      <img src="images/products/shoes.jpg" onclick="changeImage(this)">
+      <img src="images/products/shoes2.jpg" onclick="changeImage(this)">
+<img src="images/products/shoes3.jpg" onclick="changeImage(this)">
+<img src="images/products/shoes4.jpg" onclick="changeImage(this)">
+
+      <!-- Add shoes2/shoes3 if created -->
+    </div>
+  </div>
+
+
+  <!-- RIGHT: PRODUCT DETAILS -->
+  <div class="product-info">
+
+    <h1 class="product-title">Lightweight Running Shoes – Breathable Mesh | Comfort Cushion</h1>
+
+    <div class="rating-box">
+      ⭐⭐⭐⭐☆ <span class="rating-count">(4,201 reviews)</span>
+    </div>
+
+    <!-- Price Section -->
+    <div class="price-box">
+      <span class="new-price">₹1,499</span>
+      <span class="old-price">₹1,999</span>
+      <span class="discount-tag">25% OFF</span>
+    </div>
+
+    <!-- Size Options -->
+    <div class="size-box">
+      <h3>Select Size</h3>
+      <div class="size-buttons">
+        <button>6</button>
+        <button>7</button>
+        <button>8</button>
+        <button>9</button>
+        <button>10</button>
+      </div>
+    </div>
+
+    <!-- Highlights -->
+    <div class="highlights">
+      <h3>Highlights</h3>
+      <ul>
+        <li>Ultra-light design for comfortable running</li>
+        <li>Breathable mesh upper</li>
+        <li>Shock-absorbing EVA sole</li>
+        <li>Flexible and durable outsole</li>
+        <li>Perfect for running, gym & everyday wear</li>
+      </ul>
+    </div>
+
+    <!-- Buttons -->
+    <div class="cta-buttons">
+      <a href="cart.html" class="buy-now">Buy Now</a>
+      <a href="cart.html" class="add-cart"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+    </div>
+
+    <!-- Specifications -->
+    <div class="specs-box">
+      <h3>Specifications</h3>
+      <table>
+        <tr><td>Material</td><td>Breathable Mesh</td></tr>
+        <tr><td>Sole Type</td><td>EVA Cushion Sole</td></tr>
+        <tr><td>Closure</td><td>Lace-Up</td></tr>
+        <tr><td>Weight</td><td>220g (per shoe)</td></tr>
+        <tr><td>Suitable For</td><td>Running, Training, Daily Use</td></tr>
+      </table>
+    </div>
+
+    <!-- Care -->
+    <div class="detail-box">
+      <h3>Care Instructions</h3>
+      <p>Remove dust with soft cloth. Hand wash recommended. Dry in shade.</p>
+    </div>
+
+    <!-- Shipping -->
+    <div class="shipping-box">
+      <p><i class="fas fa-truck"></i> Fast Delivery Available</p>
+      <p><i class="fas fa-clock"></i> Delivery: 2–5 days</p>
+      <p><i class="fas fa-map-marker-alt"></i> Ships to: India</p>
+    </div>
+
+    <!-- Seller Info -->
+    <div class="seller-box">
+      <h3>Seller</h3>
+      <p><b>ActiveGear Official Store</b></p>
+      <p>⭐ 4.8 rating | 30k+ sales</p>
+      <p><i class="fas fa-shield-alt"></i> CartNova Buyer Protection</p>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+function changeImage(el) {
+  document.getElementById("main-img").src = el.src;
+}
+</script>
+
+</body>
+</html>

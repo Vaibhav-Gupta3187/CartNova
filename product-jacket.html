@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CartNova | Men's Winter Jacket</title>
+
+  <link rel="stylesheet" href="css/product.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- ===========================
+      SIMPLE PRODUCT HEADER
+=========================== -->
+<header class="product-header">
+  <div class="ph-left">
+    <img src="images/logo.png" class="ph-logo">
+    <span class="ph-name">CartNova</span>
+  </div>
+
+  <div class="ph-right">
+    <a href="cart.html" class="cart-btn">
+      <i class="fas fa-shopping-cart"></i> Cart
+    </a>
+  </div>
+</header>
+
+
+<!-- ===========================
+      PRODUCT PAGE MAIN
+=========================== -->
+<section class="product-container">
+
+  <!-- LEFT: IMAGE GALLERY -->
+  <div class="product-gallery">
+    <img id="main-img" src="images/products/jacket.jpg" class="main-image">
+
+    <div class="thumb-row">
+      <img src="images/products/jacket.jpg" onclick="changeImage(this)">
+      <img src="images/products/jacket1.jpg" onclick="changeImage(this)">
+<img src="images/products/jacket2.jpg" onclick="changeImage(this)">
+<img src="images/products/jacket3.jpg" onclick="changeImage(this)">
+
+      <!-- Add optional jacket2/jacket3 images if available -->
+    </div>
+  </div>
+
+
+  <!-- RIGHT: PRODUCT DETAILS -->
+  <div class="product-info">
+
+    <h1 class="product-title">Men’s Winter Jacket – Thermal & Windproof</h1>
+
+    <div class="rating-box">
+      ⭐⭐⭐⭐☆ <span class="rating-count">(3,102 reviews)</span>
+    </div>
+
+    <!-- Price Section -->
+    <div class="price-box">
+      <span class="new-price">₹2,299</span>
+      <span class="old-price">₹2,999</span>
+      <span class="discount-tag">24% OFF</span>
+    </div>
+
+    <!-- Color Options -->
+    <div class="color-box">
+      <h3>Available Colors</h3>
+      <div class="color-list">
+        <span class="color black"></span>
+        <span class="color navy"></span>
+        <span class="color grey"></span>
+      </div>
+    </div>
+
+    <!-- Size Selection -->
+    <div class="size-box">
+      <h3>Select Size</h3>
+      <div class="size-buttons">
+        <button>M</button>
+        <button>L</button>
+        <button>XL</button>
+        <button>XXL</button>
+      </div>
+    </div>
+
+    <!-- Highlights -->
+    <div class="highlights">
+      <h3>Highlights</h3>
+      <ul>
+        <li>Thermal inner lining for maximum warmth</li>
+        <li>Windproof and water-resistant outer shell</li>
+        <li>High-quality zippers and deep pockets</li>
+        <li>Lightweight yet extremely durable</li>
+        <li>Perfect for winter, trekking, and travel</li>
+      </ul>
+    </div>
+
+    <!-- Buttons -->
+    <div class="cta-buttons">
+      <a href="cart.html" class="buy-now">Buy Now</a>
+      <a href="cart.html" class="add-cart"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+    </div>
+
+    <!-- Size Chart -->
+    <div class="specs-box">
+      <h3>Size Chart</h3>
+      <table>
+        <tr><td>M</td><td>Chest: 38–40"</td></tr>
+        <tr><td>L</td><td>Chest: 40–42"</td></tr>
+        <tr><td>XL</td><td>Chest: 42–44"</td></tr>
+        <tr><td>XXL</td><td>Chest: 44–46"</td></tr>
+      </table>
+    </div>
+
+    <!-- Product Details -->
+    <div class="detail-box">
+      <h3>Material & Care</h3>
+      <p><b>Material:</b> Polyester Outer, Fleece Inner</p>
+      <p><b>Care:</b> Machine wash cold, Do not bleach</p>
+    </div>
+
+    <!-- Shipping -->
+    <div class="shipping-box">
+      <p><i class="fas fa-truck"></i> Fast Delivery Available</p>
+      <p><i class="fas fa-clock"></i> Estimated Delivery: 2–4 days</p>
+      <p><i class="fas fa-map-marker-alt"></i> Ships to: India</p>
+    </div>
+
+    <!-- Seller Info -->
+    <div class="seller-box">
+      <h3>Seller</h3>
+      <p><b>WinterWear Official Store</b></p>
+      <p>⭐ 4.7 rating | 18k+ sales</p>
+      <p><i class="fas fa-shield-alt"></i> CartNova Buyer Protection</p>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+function changeImage(el) {
+  document.getElementById("main-img").src = el.src;
+}
+</script>
+
+</body>
+</html>

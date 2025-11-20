@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CartNova | Eco-Friendly Yoga Mat</title>
+
+  <link rel="stylesheet" href="css/product.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- ===========================
+      SIMPLE PRODUCT HEADER
+=========================== -->
+<header class="product-header">
+  <div class="ph-left">
+    <img src="images/logo.png" class="ph-logo">
+    <span class="ph-name">CartNova</span>
+  </div>
+
+  <div class="ph-right">
+    <a href="cart.html" class="cart-btn">
+      <i class="fas fa-shopping-cart"></i> Cart
+    </a>
+  </div>
+</header>
+
+
+<!-- ===========================
+      PRODUCT PAGE MAIN
+=========================== -->
+<section class="product-container">
+
+  <!-- LEFT: IMAGE GALLERY -->
+  <div class="product-gallery">
+    <img id="main-img" src="images/products/yogamat.jpg" class="main-image">
+
+    <div class="thumb-row">
+      <img src="images/products/yogamat.jpg" onclick="changeImage(this)">
+      <img src="images/products/yogamat1.jpg" onclick="changeImage(this)">
+<img src="images/products/yogamat2.jpg" onclick="changeImage(this)">
+<img src="images/products/yogamat3.jpg" onclick="changeImage(this)">
+
+      <!-- Add optional thumbnails if available -->
+    </div>
+  </div>
+
+
+  <!-- RIGHT: PRODUCT DETAILS -->
+  <div class="product-info">
+
+    <h1 class="product-title">Eco-Friendly Yoga Mat – Anti-Slip | 6mm Thick</h1>
+
+    <div class="rating-box">
+      ⭐⭐⭐⭐⭐ <span class="rating-count">(5,412 reviews)</span>
+    </div>
+
+    <!-- Price Section -->
+    <div class="price-box">
+      <span class="new-price">₹899</span>
+      <span class="old-price">₹1,299</span>
+      <span class="discount-tag">30% OFF</span>
+    </div>
+
+    <!-- Thickness Options -->
+    <div class="size-box">
+      <h3>Thickness</h3>
+      <div class="size-buttons">
+        <button>6mm</button>
+        <button>8mm</button>
+        <button>10mm</button>
+      </div>
+    </div>
+
+    <!-- Highlights -->
+    <div class="highlights">
+      <h3>Highlights</h3>
+      <ul>
+        <li>Non-slip textured surface for perfect grip</li>
+        <li>Eco-friendly TPE material</li>
+        <li>Lightweight and durable</li>
+        <li>Perfect for Yoga, Pilates, Workouts</li>
+        <li>Easy to clean and wash</li>
+      </ul>
+    </div>
+
+    <!-- Buttons -->
+    <div class="cta-buttons">
+      <a href="cart.html" class="buy-now">Buy Now</a>
+      <a href="cart.html" class="add-cart"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+    </div>
+
+    <!-- Specifications -->
+    <div class="specs-box">
+      <h3>Specifications</h3>
+      <table>
+        <tr><td>Material</td><td>TPE Eco-Friendly</td></tr>
+        <tr><td>Thickness</td><td>6mm</td></tr>
+        <tr><td>Dimensions</td><td>183cm x 61cm</td></tr>
+        <tr><td>Weight</td><td>900g</td></tr>
+        <tr><td>Surface</td><td>Dual Texture Anti-Slip</td></tr>
+      </table>
+    </div>
+
+    <!-- Care -->
+    <div class="detail-box">
+      <h3>Care Instructions</h3>
+      <p>Wipe with damp cloth. Avoid direct sunlight for long hours.</p>
+    </div>
+
+    <!-- Shipping -->
+    <div class="shipping-box">
+      <p><i class="fas fa-truck"></i> Free Express Shipping</p>
+      <p><i class="fas fa-clock"></i> Delivery: 3–5 Days</p>
+      <p><i class="fas fa-map-marker-alt"></i> Ships across India</p>
+    </div>
+
+    <!-- Seller Info -->
+    <div class="seller-box">
+      <h3>Seller</h3>
+      <p><b>FitLife Official Store</b></p>
+      <p>⭐ 4.9 rating | 20k+ sales</p>
+      <p><i class="fas fa-shield-alt"></i> CartNova Buyer Protection</p>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+function changeImage(el) {
+  document.getElementById("main-img").src = el.src;
+}
+</script>
+
+</body>
+</html>

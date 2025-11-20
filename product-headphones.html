@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CartNova | Noise Cancelling Headphones</title>
+
+  <link rel="stylesheet" href="css/product.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- ===========================
+      SIMPLE PRODUCT HEADER
+=========================== -->
+<header class="product-header">
+  <div class="ph-left">
+    <img src="images/logo.png" class="ph-logo">
+    <span class="ph-name">CartNova</span>
+  </div>
+
+  <div class="ph-right">
+    <a href="cart.html" class="cart-btn">
+      <i class="fas fa-shopping-cart"></i> Cart
+    </a>
+  </div>
+</header>
+
+
+<!-- ===========================
+      PRODUCT PAGE MAIN
+=========================== -->
+<section class="product-container">
+
+  <!-- LEFT: IMAGE GALLERY -->
+  <div class="product-gallery">
+    <img id="main-img" src="images/products/headphones.jpg" class="main-image">
+
+    <div class="thumb-row">
+      <img src="images/products/headphones.jpg" onclick="changeImage(this)">
+      <img src="images/products/headphones1.jpg" onclick="changeImage(this)">
+<img src="images/products/headphones2.jpg" onclick="changeImage(this)">
+<img src="images/products/headphones3.jpg" onclick="changeImage(this)">
+
+
+      <!-- Optional thumbnails -->
+    </div>
+  </div>
+
+
+  <!-- RIGHT: PRODUCT DETAILS -->
+  <div class="product-info">
+
+    <h1 class="product-title">Noise Cancelling Headphones – SoundPro Series</h1>
+
+    <div class="rating-box">
+      ⭐⭐⭐⭐☆ <span class="rating-count">(2,981 reviews)</span>
+    </div>
+
+    <!-- Price Section -->
+    <div class="price-box">
+      <span class="new-price">₹5,499</span>
+      <span class="old-price">₹6,299</span>
+      <span class="discount-tag">12% OFF</span>
+    </div>
+
+    <!-- Coupons -->
+    <div class="coupon-box">
+      <p><i class="fas fa-ticket-alt"></i> Coupon Available</p>
+      <button>Apply ₹300 OFF</button>
+    </div>
+
+    <!-- Shipping -->
+    <div class="shipping-box">
+      <p><i class="fas fa-truck"></i> Free Delivery on All Orders</p>
+      <p><i class="fas fa-map-marker-alt"></i> Ships to: India</p>
+      <p><i class="fas fa-clock"></i> Estimated Delivery: 4–6 days</p>
+    </div>
+
+    <!-- Highlights -->
+    <div class="highlights">
+      <h3>Highlights</h3>
+      <ul>
+        <li>Active Noise Cancellation (ANC)</li>
+        <li>40mm High-Resolution Drivers</li>
+        <li>Up to 30 Hours Battery Life</li>
+        <li>Bluetooth 5.3 Connectivity</li>
+        <li>ComfortFit Earcups</li>
+      </ul>
+    </div>
+
+    <!-- Buttons -->
+    <div class="cta-buttons">
+      <a href="cart.html" class="buy-now">Buy Now</a>
+      <a href="cart.html" class="add-cart"><i class="fas fa-cart-plus"></i> Add to Cart</a>
+    </div>
+
+    <!-- Specifications -->
+    <div class="specs-box">
+      <h3>Specifications</h3>
+      <table>
+        <tr><td>Driver Size</td><td>40mm</td></tr>
+        <tr><td>Connectivity</td><td>Bluetooth 5.3</td></tr>
+        <tr><td>Battery Life</td><td>30 Hours</td></tr>
+        <tr><td>Noise Cancellation</td><td>Active (ANC)</td></tr>
+        <tr><td>Charging</td><td>USB-C Fast Charging</td></tr>
+      </table>
+    </div>
+
+    <!-- Seller Info -->
+    <div class="seller-box">
+      <h3>Seller</h3>
+      <p><b>SoundPro Official Store</b></p>
+      <p>⭐ 4.9 rating | 25k+ sales</p>
+      <p><i class="fas fa-shield-alt"></i> CartNova Buyer Protection</p>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+function changeImage(el) {
+  document.getElementById("main-img").src = el.src;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CartNova | Cart</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- NAVBAR (same as index) -->
+<header class="main-header">
+  <div class="top-header container">
+    <div class="logo">
+      <a href="index.html"><img src="images/logo.png" alt="CartNova Logo"></a>
+      <h1>CartNova</h1>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search for products...">
+      <button class="scanner-btn"><i class="fas fa-camera"></i></button>
+      <button class="search-btn"><i class="fas fa-search"></i></button>
+    </div>
+
+    <div class="header-right">
+      <div class="header-item"><i class="fas fa-user"></i><a href="login.html">Account</a></div>
+      <div class="header-item cart">
+        <a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a>
+        <span class="cart-count">2</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="bottom-nav container">
+    <div class="nav-left">
+      <i class="fas fa-bars"></i>
+      <span><b>All Categories</b></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="cart.html">Cart</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ========== CART SECTION ========== -->
+<section class="cart-section container">
+  <h2>Your Cart</h2>
+
+  <div class="cart-wrapper">
+
+    <!-- LEFT: cart items -->
+    <div class="cart-items">
+
+      <div class="cart-item">
+        <img src="images/products/watch.jpg" alt="">
+        <div class="item-details">
+          <h3>Smart Watch</h3>
+          <p class="brand">Brand: NovaTech</p>
+          <p class="price">₹3,999</p>
+
+          <div class="quantity-box">
+            <button class="qty-btn"><i class="fas fa-minus">-</i>
+</button>
+            <span class="qty">1</span>
+            <button class="qty-btn"><i class="fas fa-plus">+</i></button>
+          </div>
+
+          <button class="remove-btn"><i class="fas fa-trash"></i> Remove</button>
+        </div>
+      </div>
+
+      <div class="cart-item">
+        <img src="images/products/headphones.jpg" alt="">
+        <div class="item-details">
+          <h3>Noise Cancelling Headphones</h3>
+          <p class="brand">Brand: SoundPro</p>
+          <p class="price">₹5,499</p>
+
+          <div class="quantity-box">
+            <button class="qty-btn"><i class="fas fa-minus">-</i></button>
+            <span class="qty">1</span>
+            <button class="qty-btn"><i class="fas fa-plus">+</i></button>
+          </div>
+
+          <button class="remove-btn"><i class="fas fa-trash"></i> Remove</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: Summary -->
+    <div class="cart-summary">
+      <h3>Price Summary</h3>
+
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span>₹9,498</span>
+      </div>
+
+      <div class="summary-row">
+        <span>Shipping</span>
+        <span class="green">FREE</span>
+      </div>
+
+      <div class="summary-row total">
+        <b>Total</b>
+        <b>₹9,498</b>
+      </div>
+
+      <a href="#" class="checkout-btn">Proceed to Checkout</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+    <div>
+      <h3>CartNova</h3>
+      <p>Your one-stop shop for everything you love.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Follow Us</h4>
+      <div class="socials">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+      </div>
+    </div>
+  </div>
+  <p class="copyright">© 2025 CartNova. All rights reserved.</p>
+</footer>
+
+<script src="js/navbar.js"></script>
+</body>
+</html>
